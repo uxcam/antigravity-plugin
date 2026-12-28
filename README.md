@@ -36,7 +36,7 @@ You need a UXCam account with access to at least one app. No API key is needed.
   UXCam permissions.
 - The plugin cannot delete data, change settings or invite people. Three tools save their own
   results in UXCam: the integration check, a saved report that is run again, and the status of
-  report runs that have stopped.
+  report runs that have stopped. Some features add more.
 - The UXCam data you ask for is sent to the AI model you use in Antigravity.
 - The plugin contains no hooks, scripts or background processes. It only connects to
   `https://connect.uxcam.com/mcp/`.
