@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "uxcam",
+  "displayName": "UXCam",
+  "version": "1.0.0",
+  "description": "Ask about your app's sessions, crashes, funnels and retention, see what users did before a problem, and set up the UXCam SDK from your editor.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show my app's top crashes from the last 7 days and find the likely cause in this codebase",
+    "Add the UXCam SDK to this app, then check that sessions and screens are arriving",
+    "Where do new users of my app drop off during onboarding, and what did they do just before leaving?"
+  ],
+  "author": {
+    "name": "UXCam Inc",
+    "email": "support@uxcam.com",
+    "url": "https://uxcam.com"
+  },
+  "homepage": "https://help.uxcam.com/en/collections/19763985-uxcam-mcp",
+  "license": "Proprietary",
+  "keywords": ["analytics", "product analytics", "session replay", "crash reporting", "mobile", "funnels", "retention", "heatmaps", "sdk", "mcp"]
+}
